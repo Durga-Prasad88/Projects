@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Book Form</title>
+</head>
+<body>
+
+<h2>Enter Book Details</h2>
+
+<form th:action="@{/save}" th:object="${book}" method="post">
+    <table>
+        <tr>
+            <td>Book ID:</td>
+            <td><input type="text" th:field="*{id}" /></td>
+        </tr>
+        <tr>
+            <td>Book Name:</td>
+            <td><input type="text" th:field="*{name}" /></td>
+        </tr>
+        <tr>
+            <td>Author:</td>
+            <td><input type="text" th:field="*{author}" /></td>
+        </tr>
+        <tr>
+            <td>Password:</td>
+            <td><input type="password" th:field="*{pwd}" /></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <input type="submit" value="Save Book" />
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>

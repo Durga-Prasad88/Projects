@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+</head>
+<body>
+    <form action="allstudetdetails" method="post">
+       <fieldset style="width: 400px;">
+        <legend style="text-align: center;">Register Form</legend>
+
+        <label for="uname">Username : </label>
+        <input type="text" id="uname" placeholder="Enter your name" name="uname" required>
+        <br><br>
+
+        <label for="umail">Email : </label>
+        <input type="email" id="umail" placeholder="Enter your email" name="mail" required>
+        <br><br> 
+
+        <label for="phone">Phone number : </label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" name="phone" maxlength="10" required>
+        <br><br>
+
+        <label for="password">Password : </label>
+        <input type="password" id="password" placeholder="Enter password" name="password" required>
+        <br><br>
+
+        <label>Gender : </label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="others"> Others
+        <br><br>
+
+        <label>Languages : </label>
+        <input type="checkbox" name="lang" value="English"> English
+        <input type="checkbox" name="lang" value="Kannada"> Kannada
+        <input type="checkbox" name="lang" value="Telugu"> Telugu
+        <input type="checkbox" name="lang" value="Tamil"> Tamil
+        <input type="checkbox" name="lang" value="Malayalam"> Malayalam
+        <input type="checkbox" name="lang" value="Hindi"> Hindi
+        <br><br>
+
+        <label for="city">Cities : </label>
+        <select name="city" id="city">
+            <option value="Bengaluru">Bengaluru</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Pune">Pune</option>
+        </select>
+        <br><br>
+
+        <label for="age">Age : </label>
+        <input type="number" id="age" placeholder="Enter age" name="age">
+        <br><br>
+
+        <label for="dob">DOB : </label>
+        <input type="date" id="dob" name="date">
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+       </fieldset>
+    </form>
+</body>
+</html>

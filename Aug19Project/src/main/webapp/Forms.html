@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <form action="" method="get" autocomplete="on">
+       <fieldset style="width: 400px;">
+        <legend style="text-align: center;">Register Form</legend>
+        <label for="uname">username : </label>
+        <input type="text" id="uname" placeholder="enter your name"
+        name="uname"
+        autofocus
+        readonly
+        >
+        <br>
+        <br>
+        <label for="umail">Email : </label>
+        <input type="email" id="umail" placeholder="enter your email"
+        name="mail"
+        disabled
+        >
+        <br><br>
+        <label for="">Phone number : </label>
+        <input type="tel" placeholder="enter your phone number"
+        name="phone"
+        maxlength="10"
+        >
+        <br><br>
+        <label for="">Password : </label>
+        <input type="password" placeholder="enter the password"
+        name="password"
+        >
+        <br><br>
+        <label for="">Gender : </label>
+        <input type="radio" name="gender" value="male"><span>Male</span>
+        <input type="radio" name="gender" value="female"><span>Female</span>
+        <input type="radio" name="gender" value="others"><span>Others</span>
+
+        <br><br>
+        <label for="">langauges : </label>
+        <input type="checkbox" name="lang" value="English"><span>English</span>
+        <input type="checkbox" name="lang" value="Kannada"><span>Kannada</span>
+        <input type="checkbox" name="lang" value="Telugu"><span>Telugu</span>
+        <input type="checkbox" name="lang" value="Tamil"><span>Tamil</span>
+        <input type="checkbox" name="lang" value="Malayalam"><span>Malayalam</span>
+        <input type="checkbox" name="lang" value="Hindi"><span>Hindi</span>
+        <br><br>
+        <label for="">Address : </label>
+        <textarea name="address" id="" cols="50" rows="5"></textarea>
+
+        <br><br>
+        <label for="">Upload resume : </label>
+        <input type="file" name="files">
+        <br><br>
+        <label for="">Cities : </label>
+        <select name="city" id="" multiple>
+            <option value="Bengaluru">Bengaluru</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Pune">Pune</option>
+        </select>
+
+        <br><br>
+        <label for="">Age : </label>
+        <input type="number" placeholder="enter age " name="age">
+
+        <br><br>
+        <label for="">DOB : </label>
+        <input type="date" name="date">
+        <br><br>
+        <input type="submit">
+        <input type="reset">
+       </fieldset>
+    </form>
+</body>
+</html>

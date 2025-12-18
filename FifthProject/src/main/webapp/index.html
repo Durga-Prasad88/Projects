@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — My App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="card-left">
+        <h1 class="brand">MyApp</h1>
+        <p class="lead">Welcome back — please sign in to your account.</p>
+
+        <form class="login-form" action="#" method="post" autocomplete="on" novalidate>
+          <label for="email" class="label">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" class="input">
+
+          <label for="password" class="label">Password</label>
+          <input id="password" name="password" type="password" required minlength="6" placeholder="Enter your password" class="input">
+
+          <div class="row space-between">
+            <label class="checkbox">
+              <input type="checkbox" name="remember" /> <span>Remember me</span>
+            </label>
+            <a class="link" href="#">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn">Sign in</button>
+
+          <div class="divider"><span>or</span></div>
+
+          <div class="socials">
+            <button type="button" class="btn alt">Continue with Google</button>
+            <button type="button" class="btn alt">Continue with GitHub</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card-right" aria-hidden="true">
+        <div class="visual">
+          <h2>Secure & fast</h2>
+          <p>Access your dashboard, manage settings and track activity — all in one place.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Don't have an account? <a href="#" class="link">Sign up</a></p>
+    </footer>
+  </main>
+</body>
+</html>
